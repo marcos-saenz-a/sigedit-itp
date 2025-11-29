@@ -1,0 +1,174 @@
+# ===== ARCHIVOS CRÍTICOS DE SEGURIDAD =====
+# ⚠️ NUNCA COMMITEAR ESTOS ARCHIVOS
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+.env.test
+*.env
+
+# Claves privadas y certificados
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+private-keys/
+certificates/
+
+# ===== DEPENDENCIAS =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ===== ARCHIVOS TEMPORALES =====
+*.tmp
+*.temp
+tmp/
+temp/
+
+# ===== LOGS =====
+logs/
+*.log
+*.log.*
+loglevel.json
+
+# ===== BASES DE DATOS =====
+*.db
+*.sqlite
+*.sqlite3
+
+# ===== UPLOADS Y ARCHIVOS GENERADOS =====
+uploads/
+!uploads/.gitkeep
+generated-pdfs/
+!generated-pdfs/.gitkeep
+files/
+documents/
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+
+# ===== EXPO Y REACT NATIVE =====
+.expo/
+.expo-shared/
+web-build/
+dist/
+
+# ===== HERRAMIENTAS DE DESARROLLO =====
+.vscode/settings.json
+.vscode/launch.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== SISTEMA OPERATIVO =====
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===== COVERAGE Y TESTS =====
+coverage/
+.nyc_output/
+test-results/
+*.lcov
+
+# ===== BUILD Y DISTRIBUCIÓN =====
+build/
+dist/
+*.tgz
+*.tar.gz
+
+# ===== CONFIGURACIONES LOCALES =====
+.vscode/
+.fleet/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ===== ESPECÍFICOS DEL PROYECTO =====
+# Backups de base de datos
+*.backup
+*.dump
+*.sql.gz
+
+# Archivos de migración temporal
+migration-temp/
+backup-*/
+
+# Configuraciones locales de desarrollo
+config/local.js
+config/development.local.js
+
+# Cache
+.cache/
+*.cache
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache (https://parceljs.org/)
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
