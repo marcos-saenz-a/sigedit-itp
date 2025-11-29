@@ -93,8 +93,8 @@ gestion-interna/
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/gestion-interna.git
-cd gestion-interna
+git clone https://github.com/marcos-saenz-a/sigedit-itp.git
+cd sigedit-itp
 ```
 
 ### 2. Configurar Backend
